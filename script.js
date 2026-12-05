@@ -27,7 +27,7 @@
         'Keamanan berlapis (RBAC Admin/Petugas, CSRF, rate limiting login, prepared statement PDO) dan Audit Log read-only.'
       ],
       techStack: ['PHP 8.3 Native', 'MySQL / MariaDB (InnoDB)', 'PDO', 'Bootstrap 5.3', 'Chart.js', 'Dompdf', 'Docker'],
-      demoUrl: '#demo-siperpus',
+      demoUrl: 'https://siperpus.trpl25ung.my.id',
       repoUrl: 'https://github.com/ald0saman/siperpus'
     },
     'proj-algo-visualizer': {
@@ -93,7 +93,7 @@
     toggleButtons.forEach((btn) => {
       btn.setAttribute('aria-pressed', isDark ? 'true' : 'false');
       btn.setAttribute('aria-label', isDark ? 'Beralih ke mode terang' : 'Beralih ke mode gelap');
-      
+
       const labelText = btn.querySelector('[data-theme-label]');
       if (labelText) {
         labelText.textContent = isDark ? 'Mode Terang' : 'Mode Gelap';
@@ -101,7 +101,7 @@
 
       const sunIcons = btn.querySelectorAll('[data-theme-icon-sun]');
       const moonIcons = btn.querySelectorAll('[data-theme-icon-moon]');
-      
+
       sunIcons.forEach(icon => {
         if (isDark) icon.classList.remove('hidden');
         else icon.classList.add('hidden');
@@ -127,7 +127,7 @@
   function initMobileMenu() {
     const menuToggle = document.querySelector('[data-mobile-menu-toggle]');
     const mobileMenu = document.querySelector('[data-mobile-menu]');
-    
+
     if (!menuToggle || !mobileMenu) return;
 
     const iconOpen = menuToggle.querySelector('[data-menu-icon-open]');
