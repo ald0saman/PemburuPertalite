@@ -13,6 +13,23 @@
   // 1. DATA REPOSITORY: 3 PROYEK REKAYASA PERANGKAT LUNAK (Step 8 & 9)
   // ==========================================================================
   const PROJECTS_DATA = {
+    'proj-siperpus': {
+      id: 'proj-siperpus',
+      title: 'SIPERPUS — Sistem Informasi Perpustakaan',
+      category: 'Academic Information System & Document Automation',
+      version: 'v1.0.0',
+      status: 'Production Release',
+      description: 'SIPERPUS adalah aplikasi web manajemen ruang baca Program Studi Teknologi Rekayasa Perangkat Lunak yang dirancang untuk menggantikan pencatatan log manual. Menggunakan transaksi database atomik dengan row-level locking dan mesin PDF terintegrasi, sistem ini menjamin konsistensi stok koleksi pada peminjaman multi-buku, kalkulasi denda otomatis, serta pelaporan periodik siap cetak.',
+      features: [
+        'Katalog publik (OPAC) tanpa login dengan pencarian instan, filter kategori, dan info lokasi rak.',
+        'Sirkulasi multi-buku (1–3 buku) secara atomik dengan perpanjangan, pengembalian parsial, dan denda otomatis (terlambat, rusak, hilang).',
+        'Ekspor 5 dokumen PDF via Dompdf (Kartu Anggota, Struk Peminjaman, serta Laporan Harian, Bulanan, dan Tahunan) dengan kop dinamis.',
+        'Keamanan berlapis (RBAC Admin/Petugas, CSRF, rate limiting login, prepared statement PDO) dan Audit Log read-only.'
+      ],
+      techStack: ['PHP 8.3 Native', 'MySQL / MariaDB (InnoDB)', 'PDO', 'Bootstrap 5.3', 'Chart.js', 'Dompdf', 'Docker'],
+      demoUrl: '#demo-siperpus',
+      repoUrl: 'https://github.com/ald0saman/siperpus'
+    },
     'proj-task-engine': {
       id: 'proj-task-engine',
       title: 'Enterprise Task Engine',
