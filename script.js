@@ -30,23 +30,6 @@
       demoUrl: '#demo-siperpus',
       repoUrl: 'https://github.com/ald0saman/siperpus'
     },
-    'proj-task-engine': {
-      id: 'proj-task-engine',
-      title: 'Enterprise Task Engine',
-      category: 'Productivity & Workflow System',
-      version: 'v1.2.4',
-      status: 'Active Build',
-      description: 'Enterprise Task Engine adalah sistem orkestrasi alur kerja modern yang dirancang untuk mengatasi bottlenecks pada penjadwalan tugas tim rekayasa perangkat lunak. Menggunakan sistem antrean prioritas berbasis bobot beban dan isolasi data lokal persisten, sistem ini mampu menjaga konsistensi state tanpa ketergantungan library eksternal yang berat.',
-      features: [
-        'Manajemen antrean tugas dengan kalkulasi prioritas adaptif (High, Medium, Low).',
-        'Pelacakan throughput dan metrik performa eksekusi secara real-time.',
-        'Penyimpanan lokal persisten berbasis LocalStorage API dengan isolasi state aman.',
-        'Penyaringan status kustom (Pending, In-Progress, Completed) dengan nol latensi render.'
-      ],
-      techStack: ['HTML5 Semantic', 'Tailwind CSS', 'Vanilla JavaScript (ES6+)', 'LocalStorage API', 'CSS Grid'],
-      demoUrl: '#demo-task-engine',
-      repoUrl: 'https://github.com/ald0saman/PemburuPertalite'
-    },
     'proj-algo-visualizer': {
       id: 'proj-algo-visualizer',
       title: 'Algorithmic Code Visualizer',
