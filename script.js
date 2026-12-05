@@ -16,7 +16,7 @@
     'proj-siperpus': {
       id: 'proj-siperpus',
       title: 'SIPERPUS — Sistem Informasi Perpustakaan',
-      category: 'Academic Information System & Document Automation',
+      category: 'Academic Information System',
       version: 'v1.0.0',
       status: 'Production Release',
       description: 'SIPERPUS adalah aplikasi web manajemen ruang baca Program Studi Teknologi Rekayasa Perangkat Lunak yang dirancang untuk menggantikan pencatatan log manual. Menggunakan transaksi database atomik dengan row-level locking dan mesin PDF terintegrasi, sistem ini menjamin konsistensi stok koleksi pada peminjaman multi-buku, kalkulasi denda otomatis, serta pelaporan periodik siap cetak.',
